@@ -1,0 +1,49 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+MemoryCaptures/
+
+# Unity cache / package
+Library/PackageCache/
+Library/ShaderCache/
+
+# User-specific files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# Visual Studio / Rider / VSCode settings and caches
+.vscode/
+.vs/
+.idea/
+*.tmproj
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+
+# Gradle / Android / iOS
+.gradle/
+obj/
+.gradle/
+*.keystore
+
+# JetBrains Rider
+.idea/
+*.sln.iml
